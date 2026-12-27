@@ -1,0 +1,32 @@
+0 a
+a
+1 b
+b
+2 c
+c
+3 d
+d
+4 e
+e
+IND: 0, STEP: 1, STEP_IND: 0
+5 1
+1 b
+b
+IND: 1, STEP: 2, STEP_IND: 0
+6 3
+3 d
+d
+IND: 2, STEP: 2, STEP_IND: 1
+7 2
+2 c
+c
+IND: 3, STEP: 3, STEP_IND: 0
+8 5
+IND: 0, STEP: 1, STEP_IND: 0
+5 1
+1 b
+b
+IND: 4, STEP: 3, STEP_IND: 1
+9 4
+4 e
+e
